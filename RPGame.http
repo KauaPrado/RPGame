@@ -1,0 +1,6 @@
+@RPGame_HostAddress = http://localhost:5261
+
+GET {{RPGame_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
